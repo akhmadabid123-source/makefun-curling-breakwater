@@ -1,0 +1,6 @@
+/* makefun-curling-breakwater layout: one fixed 1280x480 stage, scaled to fit */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b2530; }
+#breakwater-app { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 8px; }
+#sheet-canvas { width: min(1280px, 98vw); height: auto; border: 3px solid #123c4c; border-radius: 10px; background: #dceef2; cursor: crosshair; }
+#controls-help { margin: 0; color: #bfe0ea; font: 600 13px system-ui, sans-serif; letter-spacing: .02em; }
